@@ -1,0 +1,16 @@
+# Virtual environments
+FastAPIENV/
+.venv/
+venv/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# OS & editor files
+.DS_Store
+.vscode/
